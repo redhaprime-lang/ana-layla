@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أنا وليلى | Ana & Layla</title>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root { --gold: #D4AF37; --black: #080808; }
+        body { background-color: var(--black); color: #fff; font-family: 'Cairo', sans-serif; margin: 0; }
+        
+        section { padding: 60px 10%; border-bottom: 1px solid #222; }
+        h2 { font-family: 'Amiri', serif; color: var(--gold); font-size: 2.5rem; text-align: center; }
+
+        /* Hero */
+        .hero { height: 80vh; background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=2047') no-repeat center/cover; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+        .logo { width: 180px; margin-bottom: 20px; }
+
+        /* Available Content List */
+        .availability-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 30px; }
+        .avail-item { background: #111; padding: 20px; border-radius: 10px; border-right: 4px solid var(--gold); }
+        .avail-item i { color: var(--gold); margin-left: 10px; }
+
+        /* Booking Form */
+        .booking-form { max-width: 600px; margin: 0 auto; background: #111; padding: 30px; border-radius: 15px; }
+        .booking-form input, .booking-form select { width: 100%; padding: 12px; margin: 10px 0; background: #222; border: 1px solid #333; color: white; border-radius: 5px; }
+        .btn-submit { width: 100%; padding: 15px; background: var(--gold); border: none; color: black; font-weight: bold; cursor: pointer; border-radius: 5px; font-size: 1.1rem; }
+
+        .footer { text-align: center; padding: 40px; background: #000; }
+        .social-links a { color: var(--gold); font-size: 1.5rem; margin: 0 10px; text-decoration: none; }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <img src="https://i.ibb.co/LzNfG2j/logo.png" class="logo" alt="Logo">
+        <h1>أنا وليلى | Ana & Layla</h1>
+        <p>تجربة استثنائية في قلب بغداد على مدار 24 ساعة</p>
+    </header>
+
+    <section id="about">
+        <h2>نبذة عنا</h2>
+        <p style="text-align: center; line-height: 1.8; max-width: 800px; margin: 0 auto;">
+            يعد "أنا وليلى" وجهتكم المثالية في بغداد للباحثين عن الرقي والهدوء. نجمع بين عراقة الضيافة وعصرية التصميم، لنقدم لكم مكاناً يناسب لقاءات الأصدقاء، جلسات العمل، أو الاسترخاء بعد يوم طويل. نتميز بخدمتنا المستمرة طوال أيام الأسبوع لضمان راحتكم في أي وقت.
+        </p>
+    </section>
+
+    <section id="features">
+        <h2>ماذا يتوفر لدينا</h2>
+        <div class="availability-list">
+            <div class="avail-item"><i class="fas fa-utensils"></i> قائمة طعام شرقية وغربية متنوعة</div>
+            <div class="avail-item"><i class="fas fa-coffee"></i> تشكيلة واسعة من القهوة المختصة والمشروبات الباردة</div>
+            <div class="avail-item"><i class="fas fa-wind"></i> أفخر أنواع النراكيل بنكهات خاصة</div>
+            <div class="avail-item"><i class="fas fa-ice-cream"></i> حلويات ووافل وكريب طازج يومياً</div>
+        </div>
+    </section>
+
+    <section id="services">
+        <h2>الخدمات والموسيقى</h2>
+        <div class="availability-list">
+            <div class="avail-item"><i class="fas fa-music"></i> <b>أجواء موسيقية:</b> موسيقى هادئة ومنتقاة بعناية لضمان راحة زبائننا.</div>
+            <div class="avail-item"><i class="fas fa-wifi"></i> <b>إنترنت مجاني:</b> خدمة Wi-Fi فائقة السرعة مخصصة للزبائن.</div>
+            <div class="avail-item"><i class="fas fa-parking"></i> <b>موقف سيارات:</b> تتوفر مساحات آمنة لركن السيارات.</div>
+            <div class="avail-item"><i class="fas fa-broadcast-tower"></i> <b>بث مباشر:</b> عرض لكافة الأحداث والمباريات الرياضية الكبرى.</div>
+        </div>
+    </section>
+
+    <section id="booking">
+        <h2>حجز موعد</h2>
+        <div class="booking-form">
+            <form action="mailto:yazanmohtar@gmail.com" method="post" enctype="text/plain">
+                <input type="text" name="الاسم" placeholder="اسمك الكامل" required>
+                <input type="tel" name="الهاتف" placeholder="رقم الهاتف" required>
+                <input type="date" name="التاريخ">
+                <select name="عدد_الأفراد">
+                    <option value="1-2">شخصين</option>
+                    <option value="3-5">3 إلى 5 أشخاص</option>
+                    <option value="6+">أكثر من 6 أشخاص</option>
+                </select>
+                <button type="submit" class="btn-submit">إرسال طلب الحجز عبر الإيميل</button>
+            </form>
+            <p style="font-size: 0.8rem; text-align: center; color: #666; margin-top: 10px;">سيتم فتح تطبيق الإيميل الخاص بك لإرسال البيانات مباشرة.</p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div style="margin-bottom: 20px;">
+            <p><i class="fas fa-map-marker-alt" style="color:var(--gold)"></i> بغداد - مقابل مجموعة الربيعي</p>
+            <p><i class="fas fa-phone" style="color:var(--gold)"></i> +964 772 525 8989</p>
+            <p><i class="fas fa-envelope" style="color:var(--gold)"></i> yazanmohtar@gmail.com</p>
+        </div>
+        <div class="social-links">
+            <a href="http://facebook.com/cafeAnawlaila" target="_blank"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/9647725258989"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        <p style="margin-top: 20px; color: #444; font-size: 0.8rem;">© 2026 جميع الحقوق محفوظة لمطعم وكافيه أنا وليلى</p>
+    </footer>
+
+</body>
+</html>
